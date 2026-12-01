@@ -1,6 +1,6 @@
 {
   "BCRI11": {
-    "dividend": 0.7
+    "dividend": 0.63
   },
   "ICRI11": {
     "dividend": 1.05
@@ -9,13 +9,13 @@
     "dividend": 0.3
   },
   "TGAR11": {
-    "dividend": 0.46
+    "dividend": 0.48
   },
   "URPR11": {
     "dividend": 0.3
   },
   "VGHF11": {
-    "dividend": 0.05
+    "dividend": 0.055
   },
   "VSLH11": {
     "dividend": 0.02
