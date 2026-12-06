@@ -21,12 +21,12 @@
     "dividend": 0.02
   },
   "IFRI11": {
-    "dividend": 1
+    "dividend": ""
   },
   "RURA11": {
     "dividend": 0.1
   },
   "JEPQ": {
-    "dividend": 0.53922
+    "dividend": 0.64041
   }
 }
